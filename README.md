@@ -119,14 +119,6 @@ npm install
 npm run dev
 ```
 
-Crie o arquivo `frontend/.env`:
-
-```env
-VITE_SUPABASE_URL=your_supabase_url
-VITE_SUPABASE_ANON_KEY=your_anon_key
-VITE_API_URL=http://localhost:8000
-```
-
 ### Banco de dados
 
 Execute o schema no Supabase SQL Editor:
@@ -168,7 +160,7 @@ patriscan/
 
 ## Contexto
 
-Desenvolvido em tempo recorde durante o **Hackathon Portfel 2026** — Escola de Engenharia Mackenzie. A arquitetura foi desenhada para ser stateless e horizontalmente escalável: backend FastAPI sem estado, isolamento por tenant via RLS no Supabase, e módulo de pricing extensível para novas fontes de dados sem alteração da API.
+Desenvolvido em tempo recorde durante o **Hackathon Escola de Engenharia Mackenzie 2026**. A arquitetura foi desenhada para ser stateless e horizontalmente escalável: backend FastAPI sem estado, isolamento por tenant via RLS no Supabase, e módulo de pricing extensível para novas fontes de dados sem alteração da API.
 
 ---
 
