@@ -1,6 +1,6 @@
 # PatriScan 🔍
 
-> Consolidação patrimonial inteligente via IA — desenvolvido para o **Hackathon Portfel 2026** (Escola de Engenharia Mackenzie)
+> Consolidação patrimonial inteligente via IA — desenvolvido para a **Portfel** (Hackathon Escola de Engenharia Mackenzie 2026)
 
 O PatriScan resolve um gargalo real da Portfel: consultores que gerenciam clientes em instituições sem integração direta precisavam boletagem manual — **4 a 6 horas por semana**, posição por posição. Com o PatriScan, esse processo cai para menos de 30 minutos: o consultor faz upload do extrato em PDF, a IA extrai tudo, ele revisa e confirma.
 
