@@ -1,4 +1,4 @@
-# Variáveis de ambiente (NUNCA subir)
+# Variáveis de ambiente
 *.env
 .env.*
 !.env.example
